@@ -1,4 +1,4 @@
-# expense-infra-vm-v1.5
+## expense-infra-vm-v1.5
 
 One `terraform apply` brings up the 3-tier Expense app on EC2, reachable over
 HTTPS at `https://expense.<your-domain>`, **with the complete monitoring lab**
